@@ -7,6 +7,7 @@ This is my personal repo for my dotfiles. Current configs:
  - `.tmux.conf` TMUX terminal multiplexer config
  - `.tmux.scripts/` TMUX scripts for automating project workspaces
  - `.vimrc` VIM editor config
+ - `AGENTS.md` Global instructions for AI coding agents (see [AI Agents](#ai-agents))
 
 ## Management
 
@@ -48,6 +49,22 @@ Useful aliases:
   - `trc` Open the TMUX config file for editing
   - `src` Reloads the ZSH and TMUX config files
   - `vrc` Open the VIM config file for editing
+
+## AI Agents
+
+`AGENTS.md` holds my personal defaults for every AI coding agent. Each tool looks for global instructions in a different place, so those paths are symlinks to the one file:
+
+| Tool | Symlink |
+| --- | --- |
+| Claude Code | `.claude/CLAUDE.md` |
+| Codex | `.codex/AGENTS.md` |
+| Antigravity CLI | `.gemini/GEMINI.md` |
+| OpenCode | `.config/opencode/AGENTS.md` |
+
+  - Edit `AGENTS.md`, not the symlinks. Changes apply to new sessions in every tool.
+  - Project instructions take precedence over this file.
+  - This repo is public, so keep secrets and private details out of it.
+  - The symlinks point to `/Users/jesse/AGENTS.md`. Recreate them if your home directory is different.
 
 ## Todo
 
